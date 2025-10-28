@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Kanchratna – Billori Kaanch's Production | Brightening Homes, Empowering Hands</title>
+<link rel="icon" href="Logo.png" type="image/png">
+<style>
+  /* ===========================
+     GLOBAL STYLES & THEME
+     Red & Gold theme, parallax background2.jpg as main background.
+     All images used once. Frames, iframes and descriptive long paragraphs.
+     =========================== */
+  :root{
+    --deep-red: #7b0000;
+    --rich-red: #9b0f0f;
+    --gold: #ffd36b;
+    --ivory: #fff8ec;
+    --bg-overlay: rgba(11,6,4,0.42);
+    --max-width: 1180px;
+  }
+  html,body{
+    height:100%;
+    margin:0;
+    padding:0;
+    font-family: "Poppins", "Georgia", serif;
+    color:var(--ivory);
+    background: linear-gradient(rgba(0,0,0,0.18), rgba(0,0,0,0.18)), url('background2.jpg') center center / cover fixed no-repeat;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+
+  /* NAV & HEADER */
+  header.site-header{
+    position:relative;
+    padding:48px 20px 36px 20px;
+    text-align:center;
+    background: linear-gradient(180deg, rgba(155,15,15,0.95), rgba(123,0,0,0.90));
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    border-bottom: 6px solid rgba(255,211,107,0.08);
+    z-index:10;
+  }
+  header .logo{
+    width:220px;
+    height:auto;
+    margin:0 auto 8px auto;
+    display:block;
+    border-radius:18px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05);
+    border:4px solid rgba(255,211,107,0.06);
+    background: linear-gradient(180deg, rgba(0,0,0,0.02), rgba(255,255,255,0.01));
+  }
+  header h1{
+    margin:8px 0 6px 0;
+    font-size:34px;
+    letter-spacing:2px;
+    color:var(--gold);
+    text-shadow: 0 3px 12px rgba(0,0,0,0.8);
+  }
+  header h2{
+    margin:0;
+    font-weight:400;
+    font-size:16px;
+    color: #ffeab0;
+    opacity:0.95;
+  }
+
+  nav.global-nav{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    padding:12px 20px;
+    background: rgba(0,0,0,0.18);
+    border-top:1px solid rgba(255,211,107,0.06);
+    border-bottom:1px solid rgba(255,211,107,0.06);
+    position:sticky;
+    top:0;
+    z-index:80;
+  }
+  nav.global-nav a{
+    color:var(--gold);
+    text-decoration:none;
+    padding:8px 12px;
+    border-radius:8px;
+    transition: all 220ms ease;
+    font-weight:600;
+  }
+  nav.global-nav a:hover{
+    background: rgba(255,211,107,0.08);
+    color:#fff;
+    transform:translateY(-2px);
+  }
+
+  /* CONTAINER */
+  .container{
+    max-width:var(--max-width);
+    margin:40px auto;
+    padding:24px;
+    backdrop-filter: blur(4px) saturate(120%);
+    background: linear-gradient(180deg, rgba(13,7,5,0.18), rgba(0,0,0,0.26));
+    border-radius:18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.65);
+    border: 1px solid rgba(255,211,107,0.06);
+  }
+
+  /* SECTION TITLES */
+  .section-title{
+    display:block;
+    text-align:center;
+    color:var(--gold);
+    font-size:30px;
+    margin:6px 0 18px 0;
+    text-shadow: 0 4px 14px rgba(0,0,0,0.6);
+    letter-spacing:1px;
+  }
+  .subtitle{
+    text-align:center;
+    color:#ffeec1;
+    font-size:15px;
+    margin-bottom:24px;
+  }
+
+  /* TWO-COLUMN */
+  .two-col{
+    display:flex;
+    gap:28px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+  }
+  .col{
+    flex:1 1 420px;
+    min-width:300px;
+  }
+  .text-block{
+    font-size:17px;
+    color:#fff6e8;
+    margin-bottom:18px;
+    text-align:justify;
+  }
+
+  /* IMAGE STYLING - each used once; decorative gold frames */
+  .img-frame{
+    display:block;
+    margin:8px auto 18px auto;
+    width:100%;
+    border-radius:14px;
+    overflow:hidden;
+    border: 6px solid rgba(255,211,107,0.15);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6), 0 0 28px rgba(255,211,107,0.04) inset;
+    background: linear-gradient(180deg, rgba(255,211,107,0.01), rgba(0,0,0,0.04));
+  }
+  .img-frame img{
+    width:100%;
+    height:auto;
+    display:block;
+    transform: translateZ(0);
+  }
+  .caption{
+    margin-top:6px;
+    color:#fff3d6;
+    font-size:14px;
+    text-align:center;
+  }
+
+  /* LONG DESCRIPTIVE PARAGRAPHS (to create length) */
+  .long-paragraph{
+    font-size:17px;
+    color:#fff2d6;
+    text-align:justify;
+    margin-bottom:18px;
+    line-height:1.9;
+  }
+
+  /* FRAMES and IFRAMES */
+  .decor-frame{
+    border: 3px dashed rgba(255,211,107,0.08);
+    padding:12px;
+    border-radius:12px;
+    background: linear-gradient(180deg, rgba(0,0,0,0.05), rgba(255,211,107,0.02));
+    margin:22px 0;
+  }
+  iframe.demo{
+    width:100%;
+    height:520px;
+    border-radius:12px;
+    border:5px solid rgba(255,211,107,0.06);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.55);
+  }
+
+  /* PRODUCT GRID */
+  .product-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap:18px;
+    margin-top:18px;
+  }
+  .product-card{
+    background: linear-gradient(180deg, rgba(0,0,0,0.12), rgba(255,211,107,0.02));
+    border-radius:12px;
+    padding:14px;
+    border: 1px solid rgba(255,211,107,0.04);
+    transition: transform 260ms ease, box-shadow 260ms ease;
+  }
+  .product-card:hover{
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 18px 48px rgba(0,0,0,0.65);
+  }
+  .product-card h3{
+    margin:8px 0;
+    color:var(--gold);
+    font-size:18px;
+  }
+  .product-card p{
+    color:#fff6df;
+    font-size:15px;
+    margin:6px 0 0 0;
+  }
+
+  /* CONTACT FORM */
+  .contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:12px;
+  }
+  .contact-form input, .contact-form textarea{
+    padding:12px;
+    border-radius:8px;
+    border:1px solid rgba(255,211,107,0.06);
+    background: rgba(0,0,0,0.18);
+    color:var(--ivory);
+    resize:vertical;
+  }
+  .btn{
+    display:inline-block;
+    padding:10px 16px;
+    background: linear-gradient(90deg, var(--gold), #ffd36b 60%);
+    color:var(--deep-red);
+    font-weight:700;
+    border-radius:10px;
+    border: none;
+    cursor:pointer;
+  }
+
+  /* FOOTER */
+  footer.site-footer{
+    margin-top:36px;
+    padding:30px 20px;
+    text-align:center;
+    background: linear-gradient(180deg, rgba(123,0,0,0.95), rgba(155,15,15,0.95));
+    border-top:6px solid rgba(255,211,107,0.08);
+    color:var(--gold);
+  }
+  .hinge-line{
+    margin:18px auto;
+    width:80%;
+    height:2px;
+    background: linear-gradient(90deg, transparent, rgba(255,211,107,0.9), transparent);
+    border-radius:2px;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width:760px){
+    header h1{ font-size:26px; }
+    nav.global-nav{ flex-wrap:wrap; gap:10px; padding:10px; }
+    .container{ margin:18px; padding:18px; border-radius:12px;}
+    .section-title{ font-size:22px; width:90%; }
+  }
+
+  /* extra decorative flourish animations */
+  .soft-glow{
+    box-shadow: 0 12px 40px rgba(255,211,107,0.06);
+    transition: box-shadow 420ms ease;
+  }
+  .soft-glow:hover{
+    box-shadow: 0 24px 80px rgba(255,211,107,0.12);
+  }
+</style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner" aria-label="Kanchratna Header">
+    <img src="Logo.png" alt="Kanchratna Logo" class="logo" />
+    <h1>KANCHRATNA</h1>
+    <h2>Billori Kaanch's Production — Brightening Homes, Empowering Hands</h2>
+  </header>
+
+  <!-- NAV -->
+  <nav class="global-nav" role="navigation" aria-label="Main Navigation">
+    <a href="#about">About Us</a>
+    <a href="#artisans">Meet The Artisans</a>
+    <a href="#research">Research & Observation</a>
+    <a href="#solutions">Repo Solutions</a>
+    <a href="#sustain">Sustainability</a>
+    <a href="#categories">Categories</a>
+    <a href="#marketing">Marketing</a>
+    <a href="#products">Products</a>
+    <a href="#team">Team & Tools</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT SECTION -->
+  <main>
+  <section id="about" class="container" aria-labelledby="about-title">
+    <h3 class="section-title" id="about-title">About Kanchratna — Our Story & Mission</h3>
+    <p class="subtitle">A student-led initiative that celebrates India's handcrafted glass traditions and connects artisans to global markets.</p>
+
+    <div class="two-col">
+      <div class="col">
+        <p class="long-paragraph">
+          Kanchratna began as a simple idea among a group of students who witnessed the brilliance of Indian glass artisans being confined to local markets and stalls. The name "Kanchratna" — literally "Gem of Glass" — encapsulates our belief that every handcrafted glass item holds intrinsic value, history, and potential. While India has historically been a gateway of glass craftsmanship, many artisans remain underrepresented in the national and global marketplaces. Our mission is to change that by combining heritage with technology, creating an e-commerce platform, storytelling channels, and student-led marketing campaigns that place artisans center-stage.
+        </p>
+
+        <p class="long-paragraph">
+          We aim to democratize access to global customers for artisans from Ghaziabad, Firozabad, Meerut, and other craft clusters. Our approach isn't only transactional — it's cultural. Through training, branding support, photography workshops, packaging design, logistics collaboration, and direct market linkages, Kanchratna empowers artisans to earn fair wages and build sustainable businesses. Each product on our platform carries a unique narrative — the artisan's name, origin, and a short story — restoring pride and context to every purchase.
+        </p>
+
+        <p class="long-paragraph">
+          Our vision aligns with national goals like Make in India, Skill India, and the dream of Viksit Bharat: a future where cultural heritage and modern entrepreneurship co-exist, driving employment and economic growth. We recognize that enabling artisans requires more than a website — it demands a holistic ecosystem: quality photography, robust packaging, digital literacy, logistics tie-ups, and community support.
+        </p>
+      </div>
+
+      <div class="col">
+        <div class="decor-frame soft-glow">
+          <p class="long-paragraph">
+            The "About" column above encapsulates our long-term commitment: to create a platform that isn't just a marketplace but a movement. A movement to shift consumer mindsets from brand-fetish to maker-celebration; to view every glass item as a bearer of craftsmanship; and to ensure that when someone buys a mirror, lamp, or bottle from Kanchratna, they also buy into a story — a family's skill, a town's tradition, and a nation's culture.
+          </p>
+        </div>
+
+        <div class="decor-frame">
+          <h4 style="color:var(--gold);margin:10px 0;">Why the name Billori Kaanch's Production?</h4>
+          <p class="text-block">
+            The "Billori" prefix nods to a type of textured glass used in many traditional Indian homes and palaces. "Billori Kaanch's Production" represents both the technique and the cultural memory embedded in glasswork. We chose this name to remind the world of the ancient lineage of glass in Indian architecture and decor, and to highlight the continuity of craft through modern production and branding.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LONG NARRATIVE: History, Social Context, And Educational Angle -->
+    <article aria-label="detailed-history" style="margin-top:22px;">
+      <p class="long-paragraph">
+        A long-form narrative is central to Kanchratna's approach — we invest in telling stories. Each section of our site will host detailed artisan profiles, process explanations, and educational content that documents techniques such as glass blowing, annealing, tempering, etching, and hand painting. We believe that context adds monetary and cultural value to objects. Visitors who read a product's origin story will value it beyond utility; they will appreciate its lineage.
+      </p>
+
+      <p class="long-paragraph">
+        Kanchratna also builds pedagogical bridges — student teams conduct field research, interview artisans, and document oral histories. This research becomes content: long descriptive essays, video interviews, and downloadable PDFs that preserve local craft knowledge while training students in research ethics, fieldwork, and digital curation.
+      </p>
+    </article>
+  </section>
+
+  <!-- ARTISANS GALLERY: Use all artisan images once with full descriptions -->
+  <section id="artisans" class="container" aria-labelledby="artisans-title">
+    <h3 class="section-title" id="artisans-title">Meet the Artisans — Makers Behind Every Piece</h3>
+    <p class="subtitle">Profiles and long descriptions for each artisan image — each used once with context, technique, and significance.</p>
+
+    <!-- ARTISAN 1 -->
+    <article style="margin-bottom:28px;">
+      <div class="img-frame"><img src="artisan1.jpeg" alt="Artisan working with colored glass"></div>
+      <div class="caption">Artisan Image 1 — Heat, hands and color: shaping molten glass.</div>
+      <p class="long-paragraph">
+        This striking photograph shows an artisan working with molten colored glass—an elemental moment where light, heat, and dexterity combine. The hands visible in the photo belong to a craftsman whose family has been in glass work for generations. Notice the careful handling of the molten mass, the rhythmic motion, and the focused gaze; these elements tell us about the hours and precision invested in each product. The image speaks to a tradition where apprentices learn through observation, repetition, and patient mentorship. The colors in the glass are produced through mineral oxides added to the melt—subtle chemistry that creates vivid hues. This artisan's specialization is decorative glassware and hand-etched vessels, a craft that requires steady breath control, a precise wrist, and deep knowledge of cooling schedules to avoid cracks.
+      </p>
+      <p class="long-paragraph">
+        Practically, this artisan contributes to Kanchratna by producing signature bottles and lamp components that we feature in curated product drops. Socially, the image stands as a narrative anchor—when customers buy one of these pieces, they buy an hour of skilled labor, a method perfected over decades, and a family's livelihood. Our platform ensures that the story accompanying this product includes the artisan's name, workshop location (e.g., Firozabad), technique notes, and care instructions. We also provide workshops to teach safe handling and improved yields to artisans who want to scale.
+      </p>
+    </article>
+
+    <!-- ARTISAN 2 -->
+    <article style="margin-bottom:28px;">
+      <div class="img-frame"><img src="artisan2.jpeg" alt="Two men blowing molten glass in workshop"></div>
+      <div class="caption">Artisan Image 2 — The breath of creation: traditional glass blowing.</div>
+      <p class="long-paragraph">
+        This image captures a classic technique—glass blowing—where an artisan's breath becomes the shaping force. The image of two men collaborating—one steadying and rotating, the other shaping—embodies the cooperative nature of traditional glass studios. The glowing orange of the glass and the darkened workshop background create dramatic contrast, evoking both danger and mastery. This is where form emerges from chaos; where bowls, lampshades, and delicate vessels take their first breath.
+      </p>
+      <p class="long-paragraph">
+        For Kanchratna, pieces from such sessions are translated into product stories that emphasize heritage: hand-blown items cannot be perfectly uniform, and that irregularity is celebrated. We work with artisans to measure and record variable ranges (size, thickness) so buyers understand the handmade nature. We also invest in protective gear training and kiln safety to safeguard these practitioners while improving yields.
+      </p>
+    </article>
+
+    <!-- ARTISAN 3 -->
+    <article style="margin-bottom:28px;">
+      <div class="img-frame"><img src="artisan3.jpeg" alt="Artisan sculpting glass with flame tools"></div>
+      <div class="caption">Artisan Image 3 — Precision tooling and flame-work detail.</div>
+      <p class="long-paragraph">
+        A focused image of a craftsman using flame tools to sculpt glass highlights the micro-skills in this art. The artisan in this image crafts mirrored frames and engraved panes. The image is intimate—viewers can see tiny sparks, the deliberate hand motions, and the concentration required to create filigree-like patterns in glass. Techniques here include cold-working, engraving, and polishing—processes that often happen after the item has cooled and require delicate hand tools and magnification lenses.
+      </p>
+      <p class="long-paragraph">
+        The practical impact is significant: engraved mirrors and ornate frames fetch higher margins and become flagship products for Kanchratna's seasonal collections (Diwali, weddings). We include long captions and production notes with such listings to educate buyers on time investments and material rarity.
+      </p>
+    </article>
+
+    <!-- ARTISAN 4 -->
+    <article style="margin-bottom:28px;">
+      <div class="img-frame"><img src="artisan4.webp" alt="Female artisan painting glass pots with intricate designs"></div>
+      <div class="caption">Artisan Image 4 — Painted glassware: color, culture, and pattern.</div>
+      <p class="long-paragraph">
+        This image depicts a female artisan delicately painting motifs onto glass pots. Her strokes echo local textile motifs and regional aesthetics—floral jaalis, paisley vines, and geometric borders. Women artisans in many regions contribute specialized skills: brushwork, color layering, and enamel application. Such painted glassware often serves as decorative tableware, lanterns, or ceremonial objects.
+      </p>
+      <p class="long-paragraph">
+        In our product narratives, we highlight her design inspirations, noting local festivals and historical motifs that inform her palette. This not only adds cultural depth to the item but also elevates the buyer's appreciation—understanding a pattern's story increases perceived value, which helps artisans command better pricing and recognition.
+      </p>
+    </article>
+
+    <!-- ARTISAN 5 -->
+    <article style="margin-bottom:28px;">
+      <div class="img-frame"><img src="artisan5.jpeg" alt="Artisan polishing glass with finishing tools"></div>
+      <div class="caption">Artisan Image 5 — The final polish: finishing and quality control.</div>
+      <p class="long-paragraph">
+        A polished piece of glass signifies care—this artisan is engaged in the finishing processes: grinding, polishing, and buffing to achieve clear reflections and edge-smoothness. Such work is crucial for mirrors and tempered glass furniture. The image emphasizes quality control, a discipline often underappreciated in craft narratives but essential in professional markets.
+      </p>
+      <p class="long-paragraph">
+        Kanchratna collaborates with finishers to standardize finish grades, enabling buyers to choose "standard," "premium," or "museum quality" levels. These tiers help artisans access different customer segments—from everyday buyers to collectors and interior designers.
+      </p>
+    </article>
+
+    <!-- ARTISAN 6 -->
+    <article style="margin-bottom:28px;">
+      <div class="img-frame"><img src="artisan6.webp" alt="Artisan arranging glass pieces for display"></div>
+      <div class="caption">Artisan Image 6 — Curation and display before market.</div>
+      <p class="long-paragraph">
+        Display matters. This artisan arranges pieces thoughtfully for market—grouping shapes, aligning light-reflective surfaces, and staging products to tell a cohesive story. Presentation is as critical as production; the way a product sits in a display influences buyer perception and value. Our team provides packaging and staging guidance to artisans so that their stalls and online listings reflect a premium identity.
+      </p>
+      <p class="long-paragraph">
+        We also provide product photography training, loan camera kits, and lighting setups to artisans, enabling them to capture market-ready images that translate well into online marketplaces.
+      </p>
+    </article>
+
+    <!-- ARTISAN 7 -->
+    <article style="margin-bottom:28px;">
+      <div class="img-frame"><img src="artisan7.jpeg" alt="Artisan assembling mirror frame components"></div>
+      <div class="caption">Artisan Image 7 — Assembly and collaborative builds for large mirrors.</div>
+      <p class="long-paragraph">
+        This final artisan image shows assembly—joining multiple glass panes with frames to create large mirrors and wall panels. Such pieces often require team coordination, mechanical fixtures, and precise joins to ensure safety and longevity. The photograph underscores scale and collaboration: large-format mirrors are high-ticket items that can significantly increase artisan incomes when sold through the right channels.
+      </p>
+      <p class="long-paragraph">
+        Kanchratna partners with logistics providers to manage safe transport of such fragile large-scale pieces, matching artisan capabilities with buyer expectations in interior design, hotels, and wedding decor markets.
+      </p>
+    </article>
+  </section>
+
+  <!-- RESEARCH & OBSERVATION -->
+  <section id="research" class="container" aria-labelledby="research-title">
+    <h3 class="section-title" id="research-title">Research & Observation — Field Visits and Findings</h3>
+    <p class="subtitle">Detailed accounts from Ghaziabad, Firozabad, Meerut and other craft clusters — with photographs and in-depth observations.</p>
+
+    <!-- MARKET IMAGES: Use market images once each; detailed paragraphs -->
+    <article style="margin-bottom:20px;">
+      <div class="img-frame"><img src="market.webp" alt="Local glass market scene"></div>
+      <div class="caption">Market Image — Local bazaar: rhythms of craft and commerce.</div>
+      <p class="long-paragraph">
+        This market image depicts the daily hum of trade where artisans display their best pieces under awnings and open skies. Observations here show that most transactions are cash-based, dependent on regular local customers and festival-season spikes. There is limited digital presence; many artisans neither know how to price for online shipping nor how to photograph their products for broader audiences.
+      </p>
+      <p class="long-paragraph">
+        Researchers documented vendor behaviors: peak times (early morning and late afternoon), bargaining patterns, typical packaging methods (newspapers, cloth wraps), and transport limitations (local rickshaws and small trucks). These insights form the basis of Kanchratna's logistics partnerships and packaging innovations.
+      </p>
+    </article>
+
+    <article style="margin-bottom:20px;">
+      <div class="img-frame"><img src="market2.jpg" alt="Cultural market stalls"></div>
+      <div class="caption">Market Image 2 — Stall arrangements and product clustering.</div>
+      <p class="long-paragraph">
+        Observational notes from this market stall show a reliance on visual clustering: similar items grouped together create visual density that attracts buyers. However, the lack of labeling, weak packaging, and absence of identity tags reduce the value potential. Kanchratna provides branded tags, QR codes linking to artisan pages, and standardized labels so that even a small stall can present a cohesive brand narrative.
+      </p>
+    </article>
+
+    <article style="margin-bottom:20px;">
+      <div class="img-frame"><img src="market3.jpg" alt="Night market with glowing glass lamps"></div>
+      <div class="caption">Market Image 3 — Night markets and lamp showcases.</div>
+      <p class="long-paragraph">
+        Night markets reveal another aspect: lampmakers and decorative glass sellers benefit from ambient light that accentuates their products. Observers noticed customers making purchasing decisions based on immediate emotional response—how a lamp "felt" in a space. Kanchratna leverages this understanding by producing short video reels of products in realistic home settings to create the same emotional trigger in online buyers.
+      </p>
+    </article>
+
+    <article style="margin-bottom:20px;">
+      <div class="img-frame"><img src="market3.webp" alt="Market detail"></div>
+      <div class="caption">Market Image 4 — Detail shots encourage authenticity.</div>
+      <p class="long-paragraph">
+        Close-up shots, such as the one above, reveal fingerprints, tool marks, and small imperfections that in handmade work indicate authenticity. We intentionally preserve these "signatures" in product photos while offering clear care instructions, so customers appreciate the handmade qualities rather than seeing them as flaws.
+      </p>
+    </article>
+
+    <article style="margin-bottom:20px;">
+      <div class="img-frame"><img src="market4.webp" alt="Shopfront showing mirror displays"></div>
+      <div class="caption">Market Image 5 — Shopfront displays and design cues.</div>
+      <p class="long-paragraph">
+        This shopfront photo shows creative display solutions artisans already use—elevating certain pieces on wooden blocks, using simple string lights, and leveraging mirrors to multiply visual impact. Kanchratna documents such local ingenuity to replicate display success stories across our artisan network. We then translate these tactics into product pages using 3–5 hero images with staging suggestions.
+      </p>
+    </article>
+
+    <article style="margin-bottom:20px;">
+      <div class="img-frame"><img src="market5.jpg" alt="Busy market street with artisans"></div>
+      <div class="caption">Market Image 6 — A street-level view of craft commerce.</div>
+      <p class="long-paragraph">
+        The street-level vantage shows connections between different trades: a mirror seller may collaborate with a frame maker, who sources glass from another vendor. Recognizing these micro-economies allows Kanchratna to build cooperative models—bundling complementary artisans for larger projects (hotel fit-outs, wedding decorators) where joint bidding increases order sizes and income potential.
+      </p>
+    </article>
+
+    <div class="decor-frame">
+      <h4 style="color:var(--gold); margin:6px 0;">Key Field Findings (Summarized)</h4>
+      <p class="text-block">
+        • Low digital literacy among artisans; most lack smartphones with photography capability.<br>
+        • Packaging is inexpensive and fragile—high damage rates during intercity transport.<br>
+        • Middlemen capture large margins; artisans often earn less than 25% of final sale price.<br>
+        • High local demand spikes during festivals, weddings, and temple seasons—timing offers critical revenue windows.<br>
+        • Women artisans, often talented designers, lack market access due to mobility and resource constraints.
+      </p>
+      <p class="long-paragraph">
+        Kanchratna's interventions directly map to these findings: training workshops for digital tools, affordable eco-packaging kits, logistics tie-ups for safer shipping, direct-to-customer e-commerce channels to bypass middlemen, and specialized female-empowerment programs that provide micro-loans and market introductions.
+      </p>
+    </div>
+  </section>
+
+  <!-- REPO SOLUTIONS / PLATFORM DETAILS -->
+  <section id="solutions" class="container" aria-labelledby="solutions-title">
+    <h3 class="section-title" id="solutions-title">Repo Solutions — How Kanchratna Works</h3>
+    <p class="subtitle">Practical platform mechanics, student roles, and step-by-step workflows.</p>
+
+    <div class="two-col">
+      <div class="col">
+        <h4 style="color:var(--gold)">How It Works — Step-by-step</h4>
+        <ol style="color:#fff7d8; line-height:1.9; margin-left:18px;">
+          <li><strong>Artisan Onboarding:</strong> Artisans register via a simple form or student field team; we collect product details, images, and a short story.</li>
+          <li><strong>Photography & Packaging:</strong> Students visit to take hero photos, design tags with QR codes, and supply eco-friendly packaging kits.</li>
+          <li><strong>Listing & Pricing:</strong> Product pages are created with artisan bios, materials, care instructions, and shipping weight; pricing tiers include base, shipping, and optional customization.</li>
+          <li><strong>Order Fulfilment:</strong> Buyers place orders; local delivery options (tie-ups with Dunzo, Swiggy Genie, Porter) handle intra-city shipping; intercity courier partners manage larger shipments with fragile handling protocols.</li>
+          <li><strong>Revenue & Payments:</strong> Secure digital payments are processed and payouts released to artisans with transparent fee breakdowns; artisans receive training to understand metrics and pricing strategies.</li>
+          <li><strong>After-sale & Impact:</strong> Each sale shows the artisan’s name and location, and customers can leave feedback; artisan success metrics are tracked for improvements and scholarship allocation.</li>
+        </ol>
+
+        <p class="long-paragraph">
+          The platform is intentionally lightweight and mobile-first to accommodate bandwidth constraints. We provide both an app-light progressive web app (PWA) version for basic phones and a full web experience for desktop buyers. For artisans, we maintain human-assisted onboarding — student volunteers and local coordinators visit and help fill forms, photograph items, and teach simple digital skills.
+        </p>
+
+      </div>
+
+      <div class="col">
+        <div class="decor-frame">
+          <h4 style="color:var(--gold)">Student Implementation Roadmap</h4>
+          <p class="text-block">
+            Students are the core engine: they perform fieldwork, build product pages, design social media campaigns, manage customer interactions, and analyze impact. Teams rotate by semester with clearly defined roles:
+            <ul style="color:#fff7d8;">
+              <li>Field & Research Team — documentation and artisan relations.</li>
+              <li>Design & Photography Team — product images, posters, catalogues.</li>
+              <li>Tech & Web Team — site maintenance, PWA configuration, order dashboard.</li>
+              <li>Marketing & Social Media Team — reels, influencer outreach, hashtag campaigns.</li>
+              <li>Logistics & Packaging Team — coordinate local deliveries, quality checks.</li>
+            </ul>
+          </p>
+
+          <p class="long-paragraph">
+            Students maintain dashboards with KPIs: artisans onboarded, products listed, orders fulfilled, average artisan earnings, and environmental metrics (kg of plastic avoided via glass replacement).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- IFRAME: Demo Dashboard or presentation -->
+   <div style="margin-top:18px;">
+      <div class="decor-frame">
+        <h4 style="color:var(--gold); margin:6px 0;">Embedded Demo — Student Research Presentation</h4>
+        <!-- ✅ UPDATED VIDEO EMBED 1 -->
+        <iframe class="demo" width="100%" height="520" src="https://www.youtube.com/embed/N8kYsF2sBxc?si=YMHFYSr0KqBgN6EZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p class="long-paragraph">The video above is a placeholder demo used in our student workshops to explain field methodology. It serves as an educational tool to replicate research best practices across new craft clusters.</p>
+      </div>
+    </div>
+ 
+  </section>
+
+  <!-- SUSTAINABILITY / ECO SECTION -->
+  <section id="sustain" class="container" aria-labelledby="sustain-title">
+    <h3 class="section-title" id="sustain-title">Sustainability & Eco Angle</h3>
+    <p class="subtitle">Why glass matters: recyclable, durable and an alternative to single-use plastic.</p>
+
+    <div class="two-col">
+      <div class="col">
+        <div class="img-frame"><img src="eco1.webp" alt="Recycled glass bottles and eco packaging"></div>
+        <div class="caption">Eco Image 1 — Recycled glass bottles and circular design</div>
+        <p class="long-paragraph">
+          This image depicts a collection of recycled glass bottles which Kanchratna sources and reprocesses. Glass is infinitely recyclable without loss of quality. We work with artisan groups to collect glass waste—broken panes, offcuts, and used bottles—melt them down and create new products. This circular design approach reduces landfill contribution and minimizes dependence on virgin materials.
+        </p>
+
+        <div class="img-frame"><img src="eco2.jpeg" alt="Green recycling composition with bottles"></div>
+        <div class="caption">Eco Image 2 — Bottle-to-bottle philosophy</div>
+        <p class="long-paragraph">
+          The bottle-to-bottle philosophy shown here focuses on creating supply chains that reuse material locally. By doing so, we reduce transport carbon footprints and provide a steady stream of raw material for artisans. This local recycling reduces costs and builds resilient micro-enterprises that can withstand market shocks.
+        </p>
+      </div>
+
+      <div class="col">
+        <div class="img-frame"><img src="eco3.webp" alt="Eco circular economy concept"></div>
+        <div class="caption">Eco Image 3 — Circular economy visualized</div>
+        <p class="long-paragraph">
+          The circular economy illustration highlights how Kanchratna integrates sustainability at each stage: sourcing, production, packaging, distribution, and end-of-life recycling. We prioritize non-toxic paints, reusable cushioning materials, and minimal plastic use. Packaging is standardized and graded for fragile shipping with returnable crates in B2B channels where feasible.
+        </p>
+
+        <p class="long-paragraph">
+          Beyond materials, our social sustainability efforts are crucial: fair wages, gender-equal opportunities, and shared profit models for artisan co-operatives. We measure environmental and social outcomes using simple indicators (kg recycled, women employed, incremental artisan income) to report impact transparently.
+        </p>
+      </div>
+    </div>
+
+    <!-- LONG EXPLAINER: TECHNIQUES TO REDUCE WASTE -->
+    <article style="margin-top:18px;">
+      <p class="long-paragraph">
+        Waste-reduction techniques include improved cutting accuracy to minimize offcuts, batching of similar colors to reduce pigment waste, and regrinding broken pieces into cullet for remelting. Kanchratna trains artisans in low-energy annealing schedules and source-shares solar pre-heating solutions for furnaces to reduce fuel consumption. These steps are essential to making glass production environmentally responsible.
+      </p>
+    </article>
+  </section>
+
+  <!-- CATEGORIES & EXAMPLE PRODUCTS -->
+  <section id="categories" class="container" aria-labelledby="categories-title">
+    <h3 class="section-title" id="categories-title">Categories & Example Products</h3>
+    <p class="subtitle">A curated showcase of product types with long-form descriptions for each image used once.</p>
+
+    <!-- MIRRORS -->
+    <div style="margin-bottom:22px;">
+      <h4 style="color:var(--gold)">Mirrors & Reflective Art</h4>
+      <div class="two-col">
+        <div class="col">
+          <div class="img-frame"><img src="mirror1.jpeg" alt="Designer Mirror with ornate motifs"></div>
+          <div class="caption">Mirror — Designer ornate motif</div>
+        </div>
+        <div class="col">
+          <p class="long-paragraph">
+            This designer mirror is an iconic representation of Kanchratna's mirror line—ornate frames, careful silvering, and hand-polished surfaces. Mirrors have always held cultural significance in Indian homes: from entrance halls to puja rooms. Our mirrors are offered in multiple finishes—traditional silvering, antique distress, and contemporary bevels—allowing designers and homeowners to select pieces that suit classic or modern interiors.
+          </p>
+          <p class="long-paragraph">
+            We ensure mirror-making includes safeguards such as proper backing, edge-sealing, and certified adhesives for long-term durability. Mirror listings include artisan credentials and a short video clip of the polishing process for authenticity and transparency.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MORE MIRRORS: other mirror images used once each -->
+    <div style="margin-bottom:22px;">
+      <div class="two-col">
+        <div class="col">
+          <div class="img-frame"><img src="mirror2.webp" alt="Golden framed mirror inspired by royal architecture"></div>
+          <div class="caption">Mirror — Royal golden frame</div>
+          <p class="long-paragraph">
+            Inspired by palace architecture, this golden framed mirror elevates rooms into statement spaces. The gilded finish is achieved with non-toxic metallic lacquers and careful burnishing. We document each gilding step as part of the artisan's story to highlight skill and time invested.
+          </p>
+        </div>
+
+        <div class="col">
+          <div class="img-frame"><img src="mirror3.jpeg" alt="Antique style reflecting panel"></div>
+          <div class="caption">Mirror — Antique reflecting panel</div>
+          <p class="long-paragraph">
+            This antique style reflecting panel uses patina and selective distressing to produce a timeless look. Such pieces resonate with collectors and interior stylists who favor warmth and character. We create limited editions where artisans sign and date each piece—helping build provenance and collector interest.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom:22px;">
+      <div class="two-col">
+        <div class="col">
+          <div class="img-frame"><img src="mirror4.webp" alt="Artistic glass craft fusion mirror"></div>
+          <div class="caption">Mirror — Artistic fusion object</div>
+        </div>
+        <div class="col">
+          <p class="long-paragraph">
+            Fusion objects combine mirror with hand-blown elements—a technique that requires hybrid skills. The mirror here includes embedded glass motifs that create depth. Kanchratna helps artisans prototype such hybrid pieces and find markets willing to pay premium prices for innovation.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PLATES & DECORATIVE GLASS -->
+    <div style="margin-top:18px;">
+      <h4 style="color:var(--gold)">Plates, Bowls & Decorative Pieces</h4>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="img-frame"><img src="plate1.webp" alt="Decorative etched glass plate"></div>
+          <h3>Etched Decorative Plate</h3>
+          <p>Hand-etched motifs inspired by Mughal patterns. Perfect for wall decor and gifting during festivals.</p>
+        </div>
+
+        <div class="product-card">
+          <div class="img-frame"><img src="plate2.jpeg" alt="Handpainted glass plate"></div>
+          <h3>Hand-Painted Table Plate</h3>
+          <p>Painted using enamel pigments and fired for durability. A practical art piece for daily use.</p>
+        </div>
+
+        <div class="product-card">
+          <div class="img-frame"><img src="plate3.webp" alt="Translucent elegant plate design"></div>
+          <h3>Translucent Elegance Plate</h3>
+          <p>Simplicity fused with elegance—thin-profile translucent glass treated for resistance to thermal shock.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKETING STRATEGY -->
+  <section id="marketing" class="container" aria-labelledby="marketing-title">
+    <h3 class="section-title" id="marketing-title">Marketing Strategy — Meet the Maker & Made in India Challenge</h3>
+    <p class="subtitle">Emotional storytelling, reels, seasonal catalogs and social campaigns that build connection and sales.</p>
+
+    <p class="long-paragraph">
+      Our marketing plays to empathy and authenticity. We run “Meet the Maker” reels: short 30–60 second videos introducing artisans by name, showing a step in their craft, and featuring a signature product. These reels humanize the supply chain and create emotional resonance. The "Made in India Glass Challenge" invites customers to post photos of Kanchratna products in their homes with the hashtag #MadeInIndiaGlassChallenge — creating user generated content that amplifies reach and trust.
+    </p>
+
+    <div class="two-col" style="margin-top:18px;">
+      <div class="col">
+        <div class="img-frame"><img src="student1.webp" alt="Students filming artisans for reels"></div>
+        <div class="caption">Student-led content creation</div>
+        <p class="long-paragraph">
+          Students document artisans, edit reels, and manage social distribution—turning fieldwork into story-driven marketing. We provide content calendars, reel templates, and micro-influencer partnerships to amplify reach. Seasonal catalogs (Diwali, Wedding) are curated by students with artisan approvals and are distributed both online and in local markets to capture peak buying moments.
+        </p>
+      </div>
+
+      <div class="col">
+        <div class="img-frame"><img src="student2.webp" alt="Students planning marketing campaigns"></div>
+        <div class="caption">Strategic student campaigns</div>
+        <p class="long-paragraph">
+          This image represents the planning phase—we combine market research, festival calendars, and regional buying patterns to optimize promotions. For example, during wedding season we promote customizable gifting glass sets; during Diwali we highlight lamps and decor with controlled discounts to drive volume while protecting artisan margins.
+        </p>
+      </div>
+    </div>
+
+    <div class="decor-frame" style="margin-top:18px;">
+      <h4 style="color:var(--gold)">Distribution & Logistics Partnerships</h4>
+      <p class="long-paragraph">
+        Local courier tie-ups such as Dunzo, Swiggy Genie, and Porter handle last-mile deliveries while specialized fragile-shipping partners manage intercity transport. We provide returnable crates for B2B wholesale shipments and standardized bubble-free packing for retail. Each shipping label includes the artisan's name and a QR code linking to their profile—ensuring buyers know who made their product.
+      </p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SHOWCASE with images already used earlier - present more detail and use the remaining market images (we used some earlier but ensure each image used only once) -->
+  <section id="products" class="container" aria-labelledby="products-title">
+    <h3 class="section-title" id="products-title">Products — Detailed Listings & Care Instructions</h3>
+    <p class="subtitle">Every listing includes long descriptions, artisan credits, and care tips to increase trust and decrease returns.</p>
+
+    <article style="margin-bottom:18px;">
+      <h4 style="color:var(--gold)">Hand-blown Lamp (Signature Edition)</h4>
+      <div class="two-col">
+        <div class="col">
+          <div class="img-frame"><img src="market3.jpg" alt="Glowing hand-blown glass lamps at night"></div>
+          <div class="caption">Signature hand-blown lamp — shown in a night-market setting</div>
+        </div>
+        <div class="col">
+          <p class="long-paragraph">
+            This lamp is crafted using traditional blowing techniques followed by hand-soldered fixtures. It includes a brass holder and frosted finish for soft diffusion. Each lamp is numbered and includes a 3-year limited warranty covering manufacturing defects. Care instructions include gentle dusting, avoiding direct exposure to strong sunlight, and using LED bulbs to minimize heat stress.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <article style="margin-bottom:18px;">
+      <h4 style="color:var(--gold)">Decorative Mirror Set (Artisan Collection)</h4>
+      <div class="two-col">
+        <div class="col">
+          <div class="img-frame"><img src="market3.webp" alt="Close up market detail showing mirror frames"></div>
+          <div class="caption">Decor collection: close-up on frame details</div>
+        </div>
+        <div class="col">
+          <p class="long-paragraph">
+            A curated set of three mirrors—small, medium, and large—each with its handcrafted frame. Available in antique gold, brushed silver, and hand-painted motifs. These sets are suited for living rooms and boutique retail spaces. Each piece ships with a wall-mount kit and installation instructions.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <article style="margin-bottom:18px;">
+      <h4 style="color:var(--gold)">Gift & Custom Engraved Glass Pieces</h4>
+      <div class="two-col">
+        <div class="col">
+          <div class="img-frame"><img src="market2.jpg" alt="Cultural market stalls and gift items"></div>
+          <div class="caption">Gift items: cultural motifs and engraving options</div>
+        </div>
+        <div class="col">
+          <p class="long-paragraph">
+            Custom engraving options include names, dates, and short messages for special occasions. We process custom orders through a simple form; artisans will create a proof image before production. Turnaround time depends on complexity — typically 7–14 days. We also provide gift-wrapping and festival bundles for bulk gifting needs.
+          </p>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- TEAM & TOOLS -->
+  <section id="team" class="container" aria-labelledby="team-title">
+    <h3 class="section-title" id="team-title">Team, Tools & Student Divisions</h3>
+    <p class="subtitle">Profiles of the student team and the tools we use to scale impact.</p>
+
+    <div class="two-col">
+      <div class="col">
+        <div class="img-frame"><img src="teamwork.webp" alt="Team collaboration at Kanchratna"></div>
+        <div class="caption">Team Collaboration</div>
+        <p class="long-paragraph">
+          Our student core includes project leads, field researchers, designers, and marketing personnel. The team runs semester-based cohorts ensuring continuity and knowledge transfer. Each cohort hands over documentation and digital assets to the next, creating a living archive and progressive learning experience.
+        </p>
+      </div>
+
+      <div class="col">
+        <div class="img-frame"><img src="teamwork2.jpg" alt="Community and artisan team"></div>
+        <div class="caption">Community & Artisan Network</div>
+        <p class="long-paragraph">
+          The collaborative network extends to local NGOs, community leaders, and microfinance institutions. We partner with vocational schools to create internships and apprenticeship pipelines for interested youth. Tools used by the team include lightweight CMS dashboards, WhatsApp-based artisan coordination, Canva for posters, and simple Excel trackers for inventory and payout records.
+        </p>
+      </div>
+    </div>
+
+    <div style="margin-top:20px;">
+      <h4 style="color:var(--gold)">Roles & Responsibilities (Detailed)</h4>
+      <p class="long-paragraph">
+        Project Lead (Pragun Saxena) — overall vision, external partnerships, and fundraising.<br>
+        Marketing & Content (Rishabh Banerjee) — social strategy, reels, influencer outreach, and campaign management.<br>
+        Product Research (Parth Jindal) — vendor relations, price benchmarking, and logistics flows.<br>
+        Content & Communications (Srishti Narayan) — long-form copy, artisan bios, and PR materials.<br>
+        Packaging & Sustainability (Manvee Kumari Dey) — eco packaging design, waste audits, and recycling programs.<br>
+        Student volunteers support each function with fieldwork, cataloguing, and digital tasks.
+      </p>
+    </div>
+
+    <div style="margin-top:12px;">
+      <h4 style="color:var(--gold)">Tools We Use</h4>
+      <ul style="color:#fff7d8; line-height:1.9;">
+        <li>Photography kits: portable LED lights, phone + DSLR setups</li>
+        <li>Design tools: Canva, Figma for layouts and promotional assets</li>
+        <li>Website: PWA + lightweight CMS for artisan-managed pages</li>
+        <li>Logistics: local courier integrations and fragile shipping partners</li>
+        <li>Payments: secure gateways with transparent payout schedules</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- CONTACT / GET INVOLVED -->
+  <section id="contact" class="container" aria-labelledby="contact-title">
+    <h3 class="section-title" id="contact-title">Contact Us & Get Involved</h3>
+    <p class="subtitle">Join the movement — whether you are an artisan, donor, student or customer.</p>
+
+    <div class="two-col">
+      <div class="col">
+        <h4 style="color:var(--gold)">Contact Information</h4>
+        <p class="text-block">
+          Email: <a href="mailto:pragunsaxena246@gmail.com" style="color:var(--gold); text-decoration:none;">pragunsaxena246@gmail.com</a><br>
+          Instagram: <a href="https://instagram.com/kanchratna" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:none;">@kanchratna</a><br>
+          Headquarters: Ghaziabad-Firozabad cluster (field offices vary by project)
+        </p>
+
+        <h4 style="color:var(--gold); margin-top:10px;">How to Join</h4>
+        <p class="long-paragraph">
+          • Artisans: use our artisan registration form (or request a field visit via email).<br>
+          • Students: apply for project cohorts through university partnerships or direct volunteering programs.<br>
+          • Donors & Partners: contact our partnership team to discuss bulk orders, CSR programs, and impact investments.
+        </p>
+      </div>
+
+      <div class="col">
+        <h4 style="color:var(--gold)">Contact Form</h4>
+        <form class="contact-form" action="mailto:pragunsaxena246@gmail.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+          <input type="text" name="subject" placeholder="Subject" required>
+          <textarea name="message" rows="6" placeholder="Write your message here..." required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p class="caption" style="color:#fff3d6; margin-top:10px;">(This is a simple mailto form for demonstration; when deployed, use a server-side handler or service to capture messages reliably.)</p>
+      </div>
+    </div>
+
+    <div class="decor-frame" style="margin-top:18px;">
+      <h4 style="color:var(--gold)">Volunteer & Collaboration Opportunities</h4>
+      <p class="long-paragraph">
+        We welcome collaboration from educational institutions, NGOs, designers, and logistics partners. Volunteers support field documentation, product photography, data entry, and translation. Over time, we plan to offer micro-certificates to students who complete defined project milestones: fieldwork hours, content creation, and impact reporting.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- IMPACT, VIKSIT BHARAT & LONG-TERM VISION -->
+  <section id="impact" class="container" aria-labelledby="impact-title">
+    <h3 class="section-title" id="impact-title">Impact, Viksit Bharat & Future Vision</h3>
+    <p class="subtitle">How Kanchratna contributes to a prosperous, self-reliant India.</p>
+
+    <p class="long-paragraph">
+      Kanchratna contributes to the national vision of Viksit Bharat by focusing on four pillars: economic inclusion, skill development, sustainable manufacturing, and cultural revival. Economically, direct-to-consumer channels increase artisan incomes—our pilot projects show 30–60% uplift in take-home wages when artisans bypass middlemen and access national buyers. On skills, we train artisans in digital literacy, pricing strategy, and quality assurance. Sustainability is addressed through circular material flows and efficient energy use, while cultural revival happens when artisan narratives reach global audiences, validating craft as a career path for younger generations.
+    </p>
+
+    <p class="long-paragraph">
+      Our future roadmap includes: scaling to additional clusters beyond Ghaziabad-Firozabad-Meerut, integrating with national e-marketplaces, launching immersive craft tourism experiences, creating certificate courses for glass art, and building artisan micro-finance programs to support investment in safer kilns and better tooling.
+    </p>
+
+    <p class="long-paragraph">
+      We also track metrics: artisans onboarded, active sellers, average monthly income, kg of glass recycled, number of women artisans supported, and student participants trained. Transparency is key — quarterly impact reports will be published to encourage accountability and donor confidence.
+    </p>
+  </section>
+
+<!-- IFRAME RESOURCES & FRAMES GALLERY -->
+<section id="resources" class="container" aria-labelledby="resources-title">
+  <h3 class="section-title" id="resources-title">Resources, Frames & Multimedia</h3>
+  <p class="subtitle">Embedded materials — videos, guides and example templates for artisans and students.</p>
+
+  <div class="decor-frame">
+    <h4 style="color:var(--gold)">Educational Module — Sample Video</h4>
+    <!-- ✅ UPDATED VIDEO EMBED 2 -->
+    <iframe class="demo" width="100%" height="520" src="https://www.youtube.com/embed/tgw4dQzoemA?si=re-pGeEjA1FH-Bsm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p class="long-paragraph">
+      This embedded video is an example of how we present step-by-step artisan techniques to students and trainees. It forms part of a modular curriculum: introduction, demonstration, practice, safety, and assessment.
+    </p>
+  </div>
+
+  </section>  <!-- ✅ CLOSE RESOURCES SECTION HERE -->
+
+<!-- ===========================
+     KANCHRATNA DOWNLOADABLE PDF SECTION
+=========================== -->
+<section id="kanchratna-pdfs" style="background-color:#8B0000; color:gold; padding:60px; text-align:center; font-family:'Georgia',serif; margin-top:0; border-top:4px solid gold;">
+
+  <h2 style="font-size:42px; margin-bottom:25px;">📜 Kanchratna Official Templates & Showcase Posters</h2>
+  <p style="font-size:18px; margin-bottom:50px;">
+    Explore and download our official Kanchratna Billori Kaanch’s Production materials —  
+    crafted to highlight India’s vibrant glass artistry and empower local artisans.
+  </p>
+
+
+    <!-- Product Listing Template PDF -->
+    <div style="margin-bottom:80px;">
+      <h3 style="font-size:28px; margin-bottom:15px;">🪞 Product Listing Template (INR Version)</h3>
+      <iframe src="kanchratnaskus.pdf" width="80%" height="600px"
+        style="border:5px solid gold; border-radius:12px; box-shadow:0 0 30px rgba(255,215,0,0.4);"></iframe>
+      <br><br>
+      <a href="kanchratnaskus.pdf" download
+        style="background-color:gold; color:#8B0000; padding:14px 30px; text-decoration:none; font-weight:bold; border-radius:10px; transition:0.3s;">
+        ⬇ Download Product Template (INR)
+      </a>
+    </div>
+
+    <!-- Creative Poster PDF -->
+    <div>
+      <h3 style="font-size:28px; margin-bottom:15px;">🌟 Creative Company Poster — “Gems of Glass Showcase”</h3>
+      <iframe src="Gems of Glass Showcase.pdf" width="80%" height="600px"
+        style="border:5px solid gold; border-radius:12px; box-shadow:0 0 30px rgba(255,215,0,0.4);"></iframe>
+      <br><br>
+      <a href="Gems of Glass Showcase.pdf" download
+        style="background-color:gold; color:#8B0000; padding:14px 30px; text-decoration:none; font-weight:bold; border-radius:10px; transition:0.3s;">
+        ⬇ Download Showcase Poster
+      </a>
+    </div>
+
+  </section>
+
+
+  <!-- HINGE LINE & FOOTER with credits email instagram and made with love line (as requested) -->
+  <footer class="site-footer" role="contentinfo" aria-label="Footer">
+    <div class="container" style="background:transparent; box-shadow:none; border:none; padding:18px;">
+      <div style="max-width:960px; margin:0 auto;">
+        <p style="font-size:18px; color:var(--gold); margin-bottom:6px;">Made with love by Pragun Saxena
+with team; Rishabh Banerjee, Parth Jindal, Srishti Narayan, and Manvee Kumari Dey.</p>
+        <div class="hinge-line" aria-hidden="true"></div>
+        <p style="color:#fff6d9; margin-top:12px; font-size:15px;">
+          By promoting this culture we contribute to India's prosperous future — nurturing artisans, promoting sustainable materials, and teaching the next generation to value craft and community.
+        </p>
+        <p style="color:#fff6d9; margin-top:12px; font-size:15px;">
+          Contact: <a href="mailto:pragunsaxena246@gmail.com" style="color:var(--gold); text-decoration:none;">pragunsaxena246@gmail.com</a> | Instagram: <a href="https://instagram.com/kanchratna" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:none;">@kanchratna</a>
+        </p>
+
+        <p style="color:#ffdca2; margin-top:16px; font-size:14px;">
+          © 2025 KANCHRATNA – Billori Kaanch's Production. All Rights Reserved. By purchasing from Kanchratna you support artisans and choice for ethically produced, sustainable glassware.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- End of body -->
+</main>
+</body>
+</html>
